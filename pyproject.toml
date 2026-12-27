@@ -29,7 +29,7 @@ Issues = "https://github.com/REV3R5ED/PhishScope/issues"
 Changelog = "https://github.com/REV3R5ED/PhishScope/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-cov>=6", "ruff>=0.8", "mypy>=1.13"]
+dev = ["pytest>=8", "pytest-cov>=7.1.0", "ruff>=0.8", "mypy>=1.13"]
 
 [project.scripts]
 phishscope = "phishscope.cli.main:main"
